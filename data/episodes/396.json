@@ -1,0 +1,58 @@
+{
+  "episode": 396,
+  "title": "Завтракаст 396 – Отпуск в Леониде",
+  "date": "2026-11-26",
+  "page_url": "https://zavtracast.ru/396.html",
+  "audio_url": "https://media.blubrry.com/zavtracast/zavtracast.ru/p/zavtracast396-gtavi.mp3",
+  "duration": 16162,
+  "records": [
+    {
+      "id": "396-visionquest-dima",
+      "title": "VisionQuest",
+      "title_ru": "Квест Вижена",
+      "type": "series",
+      "host": "dima",
+      "verdict": "mixed",
+      "summary": "Сериал выделяется оригинальной концепцией с несколькими ИИ в голове Вижена и прикольной постановкой, но страдают проработка главного героя и филлерный сюжет.",
+      "t": 9118
+    },
+    {
+      "id": "396-the-lord-of-the-rings-the-rings-of-power-maxim",
+      "title": "The Lord of the Rings: The Rings of Power",
+      "title_ru": "Властелин колец: Кольца власти",
+      "type": "series",
+      "host": "maxim",
+      "verdict": "negative",
+      "summary": "Третий сезон стал чуть более выносимым из-за сокращения лишних сюжетных линий, однако сериал всё еще страдает от слабой режиссуры, дешёвого продакшена и отсебятины.",
+      "t": 9549
+    },
+    {
+      "id": "396-practical-magic-2-timur",
+      "title": "Practical Magic 2",
+      "title_ru": "Практическая магия 2",
+      "type": "movie",
+      "host": "timur",
+      "verdict": "mixed",
+      "summary": "Фильм оказался вполне нормальным мистическим триллером на вечер с неплохими интригами и комедийными элементами, несмотря на специфический женский флёр.",
+      "t": 10107
+    },
+    {
+      "id": "396-grand-theft-auto-vi-timur",
+      "title": "Grand Theft Auto VI",
+      "type": "game",
+      "host": "timur",
+      "verdict": "mixed",
+      "summary": "Игра восхищает невероятной графикой, симуляцией мира и физикой, но сильно раздражает главными героями, сюжетом и навязчивыми ограничениями вроде системы репутации.",
+      "t": 10699
+    },
+    {
+      "id": "396-grand-theft-auto-vi-maxim",
+      "title": "Grand Theft Auto VI",
+      "type": "game",
+      "host": "maxim",
+      "verdict": "positive",
+      "summary": "Проект превзошёл ожидания за счёт невероятной детализации мира, глубокой проработки систем, а также отличных персонажей и захватывающей постановки.",
+      "t": 15287
+    }
+  ]
+}
