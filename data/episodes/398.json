@@ -1,0 +1,38 @@
+{
+  "episode": 398,
+  "title": "Завтракаст 398 – Несложное печенье",
+  "date": "2026-12-17",
+  "page_url": "https://zavtracast.ru/398.html",
+  "audio_url": "https://media.blubrry.com/zavtracast/zavtracast.ru/p/zavtracast398-cookie.mp3",
+  "duration": 17303,
+  "records": [
+    {
+      "id": "398-the-grand-tour-maxim",
+      "title": "The Grand Tour",
+      "type": "series",
+      "host": "maxim",
+      "verdict": "positive",
+      "summary": "Максим похвалил перезапуск автошоу с новыми ведущими, отметив их отличную химию, интересные темы и удачное обновление формата.",
+      "t": 15898
+    },
+    {
+      "id": "398-shingeki-no-kyojin-timur",
+      "title": "Shingeki no Kyojin",
+      "title_ru": "Атака титанов",
+      "type": "anime",
+      "host": "timur",
+      "verdict": "positive",
+      "summary": "Тимур решил пересмотреть аниме и назвал его монументальным произведением с потрясающе проработанным сюжетом, глубокой драмой и проработанными детальми.",
+      "t": 16350
+    },
+    {
+      "id": "398-о-том-как-получила-популярность-серия-игр-the-trails-in-the-sky-team",
+      "title": "О том, как получила популярность серия игр The Trails In The Sky",
+      "type": "article",
+      "host": "team",
+      "verdict": "positive",
+      "url": "https://www.youtube.com/watch?v=N7tGl_Q5Y5Y",
+      "t": 0
+    }
+  ]
+}
